@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payslip>
+  <employee>
+    <id>EMP002</id>
+    <name>Jane Smith</name>
+    <email>employee2@payroll.com</email>
+    <department>Marketing</department>
+    <designation>Marketing Manager</designation>
+    <joining_date>2022-06-01</joining_date>
+  </employee>
+  <period>
+    <month>11</month>
+    <year>2025</year>
+    <month_name>November</month_name>
+  </period>
+  <earnings>
+    <basic>60000.00</basic>
+    <hra>0.00</hra>
+    <transport_allowance>0.00</transport_allowance>
+    <medical_allowance>0.00</medical_allowance>
+    <overtime>0.00</overtime>
+    <bonus>0.00</bonus>
+    <total>60000.00</total>
+  </earnings>
+  <deductions>
+    <income_tax>5625.00</income_tax>
+    <pf>1800.00</pf>
+    <professional_tax>250.00</professional_tax>
+    <loan>0.00</loan>
+    <other>0.00</other>
+    <total>7675.00</total>
+  </deductions>
+  <summary>
+    <gross_salary>60000.00</gross_salary>
+    <total_deductions>7675.00</total_deductions>
+    <net_salary>52325.00</net_salary>
+  </summary>
+  <attendance>
+    <working_days>30</working_days>
+    <present_days>0</present_days>
+    <absent_days>0</absent_days>
+    <leave_days>0</leave_days>
+    <overtime_hours>0.00</overtime_hours>
+  </attendance>
+  <generated_at>2025-11-12T14:08:23.147Z</generated_at>
+</payslip>

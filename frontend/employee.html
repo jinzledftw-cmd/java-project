@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard - Payroll Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Payroll Management System</h1>
+            <div class="user-info">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+
+        <div class="dashboard" style="margin-bottom: 20px;">
+            <div class="card">
+                <h3>My Payslips</h3>
+                <div class="card-value" id="payslip-count">0</div>
+                <div class="card-label">Total payslips</div>
+            </div>
+            <div class="card">
+                <h3>This Month</h3>
+                <div class="card-value" id="monthly-salary">₹0</div>
+                <div class="card-label">Current month salary</div>
+            </div>
+            <div class="card">
+                <h3>Attendance</h3>
+                <div class="card-value" id="attendance-days">0</div>
+                <div class="card-label">Days present this month</div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" data-target="payslips-tab">My Payslips</button>
+            <button class="tab" data-target="summary-tab">Summary</button>
+            <button class="tab" data-target="attendance-tab">Attendance</button>
+            <button class="tab" data-target="notifications-tab">Notifications</button>
+        </div>
+
+        <div id="payslips-tab" class="tab-content active">
+            <div id="payslips-list">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+
+        <div id="summary-tab" class="tab-content">
+            <div id="summary-content">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+
+        <div id="attendance-tab" class="tab-content">
+            <div id="attendance-content">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+
+        <div id="notifications-tab" class="tab-content">
+            <div id="notifications-content">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/employee.js"></script>
+</body>
+</html>
+

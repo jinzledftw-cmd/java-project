@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payroll_log>
+  <employee>
+    <id>EMP003</id>
+    <name>Bob Johnson</name>
+    <department>Sales</department>
+  </employee>
+  <period>
+    <month>11</month>
+    <year>2025</year>
+  </period>
+  <calculation>
+    <basic_salary>40000</basic_salary>
+    <allowances>
+      <hra>0</hra>
+      <transport>0</transport>
+      <medical>0</medical>
+    </allowances>
+    <additional>
+      <overtime>0</overtime>
+      <bonus>0</bonus>
+    </additional>
+    <gross_salary>40000</gross_salary>
+  </calculation>
+  <deductions>
+    <income_tax>958</income_tax>
+    <pf>1800</pf>
+    <professional_tax>250</professional_tax>
+    <loan>0</loan>
+    <other>0</other>
+    <total>3008</total>
+  </deductions>
+  <net_salary>36992</net_salary>
+  <attendance_summary>
+    <working_days>30</working_days>
+    <present_days>0</present_days>
+    <absent_days>0</absent_days>
+    <leave_days>0</leave_days>
+    <overtime_hours>0</overtime_hours>
+  </attendance_summary>
+  <metadata>
+    <status>processed</status>
+    <processed_by/>
+    <processed_at>2025-11-13T07:58:19.460Z</processed_at>
+    <created_at>2025-11-13T07:58:19.460Z</created_at>
+  </metadata>
+</payroll_log>

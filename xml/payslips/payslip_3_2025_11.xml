@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payslip>
+  <employee>
+    <id>EMP003</id>
+    <name>Bob Johnson</name>
+    <email>employee3@payroll.com</email>
+    <department>Sales</department>
+    <designation>Sales Executive</designation>
+    <joining_date>2023-03-20</joining_date>
+  </employee>
+  <period>
+    <month>11</month>
+    <year>2025</year>
+    <month_name>November</month_name>
+  </period>
+  <earnings>
+    <basic>40000.00</basic>
+    <hra>0.00</hra>
+    <transport_allowance>0.00</transport_allowance>
+    <medical_allowance>0.00</medical_allowance>
+    <overtime>0.00</overtime>
+    <bonus>0.00</bonus>
+    <total>40000.00</total>
+  </earnings>
+  <deductions>
+    <income_tax>958.00</income_tax>
+    <pf>1800.00</pf>
+    <professional_tax>250.00</professional_tax>
+    <loan>0.00</loan>
+    <other>0.00</other>
+    <total>3008.00</total>
+  </deductions>
+  <summary>
+    <gross_salary>40000.00</gross_salary>
+    <total_deductions>3008.00</total_deductions>
+    <net_salary>36992.00</net_salary>
+  </summary>
+  <attendance>
+    <working_days>30</working_days>
+    <present_days>0</present_days>
+    <absent_days>0</absent_days>
+    <leave_days>0</leave_days>
+    <overtime_hours>0.00</overtime_hours>
+  </attendance>
+  <generated_at>2025-11-13T07:58:19.449Z</generated_at>
+</payslip>

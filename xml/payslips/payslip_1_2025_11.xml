@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payslip>
+  <employee>
+    <id>EMP001</id>
+    <name>John Doe</name>
+    <email>employee1@payroll.com</email>
+    <department>Engineering</department>
+    <designation>Software Developer</designation>
+    <joining_date>2023-01-15</joining_date>
+  </employee>
+  <period>
+    <month>11</month>
+    <year>2025</year>
+    <month_name>November</month_name>
+  </period>
+  <earnings>
+    <basic>50000.00</basic>
+    <hra>7000.00</hra>
+    <transport_allowance>933.00</transport_allowance>
+    <medical_allowance>700.00</medical_allowance>
+    <overtime>0.00</overtime>
+    <bonus>0.00</bonus>
+    <total>58633.00</total>
+  </earnings>
+  <deductions>
+    <income_tax>5283.00</income_tax>
+    <pf>1800.00</pf>
+    <professional_tax>250.00</professional_tax>
+    <loan>0.00</loan>
+    <other>0.00</other>
+    <total>7333.00</total>
+  </deductions>
+  <summary>
+    <gross_salary>58633.00</gross_salary>
+    <total_deductions>7333.00</total_deductions>
+    <net_salary>51300.00</net_salary>
+  </summary>
+  <attendance>
+    <working_days>30</working_days>
+    <present_days>14</present_days>
+    <absent_days>0</absent_days>
+    <leave_days>0</leave_days>
+    <overtime_hours>0.00</overtime_hours>
+  </attendance>
+  <generated_at>2025-11-12T14:08:07.268Z</generated_at>
+</payslip>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payroll_log>
+  <employee>
+    <id>EMP001</id>
+    <name>John Doe</name>
+    <department>Engineering</department>
+  </employee>
+  <period>
+    <month>11</month>
+    <year>2025</year>
+  </period>
+  <calculation>
+    <basic_salary>50000</basic_salary>
+    <allowances>
+      <hra>7000</hra>
+      <transport>933</transport>
+      <medical>700</medical>
+    </allowances>
+    <additional>
+      <overtime>0</overtime>
+      <bonus>0</bonus>
+    </additional>
+    <gross_salary>58633</gross_salary>
+  </calculation>
+  <deductions>
+    <income_tax>5283</income_tax>
+    <pf>1800</pf>
+    <professional_tax>250</professional_tax>
+    <loan>0</loan>
+    <other>0</other>
+    <total>7333</total>
+  </deductions>
+  <net_salary>51300</net_salary>
+  <attendance_summary>
+    <working_days>30</working_days>
+    <present_days>14</present_days>
+    <absent_days>0</absent_days>
+    <leave_days>0</leave_days>
+    <overtime_hours>0</overtime_hours>
+  </attendance_summary>
+  <metadata>
+    <status>processed</status>
+    <processed_by/>
+    <processed_at>2025-11-12T14:08:07.270Z</processed_at>
+    <created_at>2025-11-12T14:08:07.270Z</created_at>
+  </metadata>
+</payroll_log>

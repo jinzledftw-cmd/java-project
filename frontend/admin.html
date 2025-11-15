@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Dashboard - Payroll Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Payroll Management System</h1>
+            <div class="user-info">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Employees</h3>
+                <div class="card-value">0</div>
+                <div class="card-label">Active employees in system</div>
+            </div>
+            <div class="card">
+                <h3>Active Employees</h3>
+                <div class="card-value">0</div>
+                <div class="card-label">Currently active</div>
+            </div>
+            <div class="card">
+                <h3>Monthly Expense</h3>
+                <div class="card-value">₹0</div>
+                <div class="card-label">Total salary expense</div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" data-target="employees-tab">Employees</button>
+            <button class="tab" data-target="payroll-tab">Payroll</button>
+            <button class="tab" data-target="attendance-tab">Attendance</button>
+            <button class="tab" data-target="reports-tab">Reports</button>
+        </div>
+
+        <div id="employees-tab" class="tab-content active">
+            <div id="employees-list">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+
+        <div id="payroll-tab" class="tab-content">
+            <div id="payroll-list">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+
+        <div id="attendance-tab" class="tab-content">
+            <div id="attendance-list">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+
+        <div id="reports-tab" class="tab-content">
+            <div id="reports-list">
+                <div class="loading"><div class="spinner"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
+
