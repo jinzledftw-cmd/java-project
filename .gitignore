@@ -1,0 +1,11 @@
+node_modules/
+.env
+database/*.db
+database/*.db-journal
+xml/payslips/*
+xml/logs/*
+*.log
+.DS_Store
+.vscode/
+.idea/
+
